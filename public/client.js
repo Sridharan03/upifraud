@@ -36,7 +36,7 @@ upiCancelBtn.addEventListener("click", () => {
 upiForm.addEventListener("submit", async (event) => {
   event.preventDefault();
   const pin = upiInput.value.trim();
-  if (pin !== "357335") {
+  if (pin !== "123456") {
     upiFailedAttempts++;
     if (upiFailedAttempts >= 3) {
       hideUpiModal();
