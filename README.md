@@ -23,15 +23,25 @@ Overall workflow
 2. What is technically innovative about your solution?
 3. How does your solution prevent or identify fraud better than a normal payment interface?
 <img width="622" height="668" alt="Screenshot 2026-12-23 101022" src="https://github.com/user-attachments/assets/fd625725-2a81-44e9-acb6-78124e063dca" />
+
 Understand the workflow with a real-life example
+
 Imagine you want to send ₹10,000 to someone.
+
 1. You enter the receiver's UPI ID.
+
 2. You enter ₹10,000.
+
 3. The system collects the transaction details.
+
 4. The fraud detection model evaluates suspicious patterns.
+
 5. The system predicts high risk.
+
 6. A warning appears: "Potentially suspicious transaction. Please verify the receiver before proceeding."
+
 This is the basic idea behind UPI fraud detection.
+
 <img width="612" height="775" alt="image" src="https://github.com/user-attachments/assets/ef3d4249-3393-4a9d-a23a-a7feda8a2bf0" />
 
 
